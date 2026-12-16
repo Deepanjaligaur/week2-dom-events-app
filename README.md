@@ -77,7 +77,4 @@ Through this project, I practiced:
 
 Full Stack Developer Intern
 
-<<<<<<< HEAD
-=======
 
->>>>>>> fbb45f226a0cca680e1c2a5d40f152dd7e1143a9
